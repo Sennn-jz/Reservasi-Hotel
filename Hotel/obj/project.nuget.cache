@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "vFF/YLIW8ac=",
+  "success": true,
+  "projectFilePath": "D:\\Kelas 11\\Hotel\\Hotel.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Axioo Pongo\\.nuget\\packages\\guna.ui2.winforms\\2.0.4.7\\guna.ui2.winforms.2.0.4.7.nupkg.sha512",
+    "C:\\Users\\Axioo Pongo\\.nuget\\packages\\system.codedom\\7.0.0\\system.codedom.7.0.0.nupkg.sha512",
+    "C:\\Users\\Axioo Pongo\\.nuget\\packages\\system.management\\7.0.0\\system.management.7.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
